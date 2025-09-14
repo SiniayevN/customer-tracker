@@ -1,0 +1,5 @@
+let customers = [
+    { name: "Alice", email: "alice228@gmail.com", purchases:["PS5", "Xbox"]},
+    { name: "Bob", email: "bobik@gmail.com", purchases: ["PC", "Nintendo"]},
+    { name: "Charlie", email: "charliecharls@gmail.com", purchases: ["PS5", "Nintendo", "PC"]},
+]
