@@ -4,8 +4,14 @@ let customers = [
     { name: "Charlie", email: "charliecharls@gmail.com", purchases: ["PS5", "Nintendo", "PC"]},
 ]
 
-console.log(customers);
+
+customers.forEach(obj => console.log(`${obj.name}\t|\t${obj.email}\t|\t${obj.purchases}`))
 
 customers.push({name: "David", email: "daviddiv@gmail.com", purchases: ["PS5"]});
 
-console.log(customers); //With one new added customer
+console.log ();
+
+customers.forEach(obj => console.log(`${obj.name}\t|\t${obj.email}\t|\t${obj.purchases}`))
+
+customers.shift (); //Removed first one 
+customers.forEach(obj => console.log(`${obj.name}\t|\t${obj.email}\t|\t${obj.purchases}`))
