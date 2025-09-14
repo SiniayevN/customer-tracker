@@ -14,4 +14,10 @@ console.log ();
 customers.forEach(obj => console.log(`${obj.name}\t|\t${obj.email}\t|\t${obj.purchases}`))
 
 customers.shift (); //Removed first one 
+console.log ();
+customers.forEach(obj => console.log(`${obj.name}\t|\t${obj.email}\t|\t${obj.purchases}`))
+
+//update email for bob
+customers[1].email = "BOBBOBBOB@gmail.com";
+console.log ();
 customers.forEach(obj => console.log(`${obj.name}\t|\t${obj.email}\t|\t${obj.purchases}`))
